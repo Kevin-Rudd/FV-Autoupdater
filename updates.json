@@ -1,7 +1,7 @@
 {
-    "version": "2.1.0",
-    "changelog": "JSON update required\n- Ambrose Island: The Mutiny – New Variant\n- Haven Island: The Herbalist – Fixes some badly placed safe clues in the Villa\n- Sapienza: Landslide – Fixes bad “Busy” logic of pottery shop supplier\n- Chongqing: Noodle Massacre – Adjusts for new standalone mod update (Allows for better compatibility and improved difficulty brick in future)\n- Romania: Updates to match new standalone mod version (includes new map screen, blending in spots)",
-    "url": "https://github.com/Kevin-Rudd/FV-Autoupdater/releases/download/2.1.0/Freelancer.Variations.2.1.0.zip"
+    "version": "2.1.1",
+    "changelog": "REQUIRES SIMPLE MOD FRAMEWORK 3",
+    "url": "https://github.com/Kevin-Rudd/FV-Autoupdater/releases/download/2.1.1/Freelancer.Variations.2.1.1.zip"
 }
 
 
